@@ -34,6 +34,6 @@ Partner B: Pavel
 
 ## Step 6: Document & App Concept 
 - [ ] **[Partner A]** Document privacy, bias, and limitations (e.g., German vs. English phishing, text-only limits).
-- [ ] **[Partner B]** Build clickable Phishing Trainer prototype in `app/` using the winning v3 agent prompt.
+- [ ] **[Partner B]** Build a clickable Phishing Trainer prototype using the best-performing prompt version selected through the predefined development-set evaluation criteria.
 - [ ] **[Both]** Finalize the 15-slide report and verify every claim is backed by data.
 - [ ] 
